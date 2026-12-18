@@ -1,0 +1,41 @@
+H3 UNLIMITED GLOBAL — DEMO V5 QA REPORT
+
+CONTENT AND STRUCTURE
+- Main page, Education, English Test, Services, Products, BetaLife, Contacts.
+- Education sub-tabs: English School, Certificates, Correspondence, School Programmes.
+- Services sub-tabs: Travel, Hospitality & Events, Painting, Fitness.
+- Products sub-tabs: Real Estate, Agriculture, Paint & Coatings, Timber & Planks.
+- Content migrated into the appropriate sections: educational methodology, General English, IELTS, Business English, certificate procedure, correspondence courses, school programmes, discounts, travel and study abroad, events/hospitality, painting services, fitness, property types, agriculture, Finecoat/Shield/Automel product categories, timber products, BetaLife community, team and executive bio, mission, partners/club information, office addresses, phones and emails.
+- Removed internal migration notes and references to the previous website from visitor-facing page content.
+
+BRANDING AND CONTACTS
+- User-provided official H3 logo is bundled locally.
+- Global network illustration is bundled locally as a transparent PNG (1920 x 1653; approximately 0.9 MB).
+- WhatsApp, Telegram, Instagram and X links are connected to the supplied destinations.
+
+CERTIFICATE CONTENT
+- Certificate text includes the assessment of listening, speaking, reading and writing, branch application, assessment process and certificate issue steps.
+- The public original page exposed a trophy/feature illustration, not a scan or specimen of an issued certificate. The demo includes a local trophy-style section illustration and does not present it as an actual issued certificate.
+
+ENGLISH TEST
+- Six separate 25-question banks: BEGINNER (A1), ELEMENTARY (A2), PRE-INTERMEDIATE (A2-B1), INTERMEDIATE (B1), UPPER-INTERMEDIATE (B2), ADVANCED (C1-C2 diagnostic range).
+- The public Beginner banks were preserved for RU/EN/ES versions.
+- Five additional question sets were authored as distinct difficulty bands because only the Beginner assessment was publicly available in the inspected materials.
+- Static validation: each bank contains 25 questions; no repeated question stems across the six English banks; all answer indices are within their option arrays.
+- Test navigation is clamped to 25/25; completion disables answer inputs and navigation; retake resets to question 1.
+- C1-C2 label is an indicative diagnostic range, not a formal CEFR certification.
+
+AUTOMATED BROWSER CHECKS
+- Chromium-based interaction checks passed for main routes and nested tabs.
+- Test UI flow completed for all six levels; the final counter remained 25/25 and retake returned to 01/25.
+- Scoring was checked with each item's keyed answer: every level returned 25/25; result state and retake reset were verified.
+- RU/EN/ES interface switching checked.
+- Responsive horizontal overflow checks passed at 360, 375, 390, 430, 768, 1024, 1280, 1440 and 1920 CSS pixels.
+- No JavaScript console errors or uncaught page errors were reported in the automated run.
+- All bundled page images (logo, global-network illustration and certificate emblem) loaded in the browser check.
+- Certificate layout was checked with four aligned skill cards; the local trophy image is loaded when the certificate tab is opened.
+
+LIMITATIONS / FINAL HUMAN CHECK
+- Testing used Chromium automation and emulated viewport sizes. Physical iPhone/Safari and Android/Chrome devices were not available for hands-on verification.
+- WhatsApp forms require the visitor to confirm sending inside WhatsApp. No backend, database, admin panel, email automation or server-side lead storage is connected in this demo.
+- Before production launch, verify translations and business details with H3, confirm the certificate's recognition requirements with recipients, and test the site after deployment on actual devices.
